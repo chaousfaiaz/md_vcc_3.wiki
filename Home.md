@@ -1,7 +1,8 @@
 <html>
 <body>
-<!--StartFragment--><h1 data-section-id="3u7w0f" data-start="117" data-end="148">Electric Roller Blades Wiki</h1>
-<p data-start="150" data-end="342">Welcome to the official wiki for the <strong data-start="187" data-end="221">Electric Roller Blades Project</strong> — your complete guide to design, technology, safety, and development of next-generation personal electric mobility gear.</p>
+<!--Start Fragment--><h1 data-section-id="3u7w0f" data-start="117" data-end="148">Electric Roller Blades by MD FAIAZ</h1>
+<p data-start="150" data-end="342">Hi I have been always thinking about innovating a fast method of travelling around town that doesn't involve a large motor cycle or a bicycle or even a skateboard which is hard to keep balance on as your feet aren't always attached to the board. The solution was to make  <strong data-start="187" data-end="221">Electric Roller Blades </strong> — your complete guide to design, technology, safety, and development of next-generation personal electric mobility gear.</p>
+
 <p data-start="344" data-end="566">Electric roller blades combine the freedom of traditional inline skating with the power of modern electric propulsion systems. This wiki documents everything from system architecture to user safety and future improvements.</p>
 <hr data-start="568" data-end="571">
 <h2 data-section-id="vjg47h" data-start="573" data-end="596">📘 Table of Contents</h2>
