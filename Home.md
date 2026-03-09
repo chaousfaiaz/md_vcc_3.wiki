@@ -5,6 +5,8 @@
 
 <p data-start="344" data-end="566">Electric roller blades combine the freedom of traditional inline skating with the power of modern electric propulsion systems. This wiki documents everything from system architecture to user safety and future improvements.</p>
 <hr data-start="568" data-end="571">
+<img width="446" height="220" alt="image" src="https://github.com/user-attachments/assets/e3d0bf73-01ce-48f0-bf7b-04a140b31552" />
+
 <h2 data-section-id="vjg47h" data-start="573" data-end="596">📘 Table of Contents</h2>
 <h3 data-section-id="oyy6ht" data-start="598" data-end="620">🔹 Getting Started</h3>
 <ul data-start="621" data-end="718">
