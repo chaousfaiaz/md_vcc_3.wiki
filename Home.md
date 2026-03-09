@@ -315,6 +315,8 @@ Belt Drive Motors | High torque, better acceleration | More maintenance
 </li>
 </ul>
 <hr data-start="4035" data-end="4038">
+<img width="784" height="220" alt="image" src="https://github.com/user-attachments/assets/1c0e352f-c45c-40dc-aae5-3da1917b9580" />
+
 <h2 data-section-id="13yd4fc" data-start="4040" data-end="4058">🤝 Contributing</h2>
 <p data-start="4060" data-end="4085">We welcome contributions!</p>
 <p data-start="4087" data-end="4104"><strong data-start="4087" data-end="4104">Ways to help:</strong></p>
