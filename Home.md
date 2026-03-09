@@ -225,6 +225,8 @@ Belt Drive Motors | High torque, better acceleration | More maintenance
 </li>
 </ul>
 <hr data-start="3220" data-end="3223">
+<img width="452" height="230" alt="image" src="https://github.com/user-attachments/assets/d86fe48f-e1c1-4301-b05b-76eb22987ed8" />
+
 <h2 data-section-id="aw9lba" data-start="3225" data-end="3246">🎮 Control Systems</h2>
 <p data-start="3248" data-end="3272">Control methods include:</p>
 <ul data-start="3274" data-end="3386">
